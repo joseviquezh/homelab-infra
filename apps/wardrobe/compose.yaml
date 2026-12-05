@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/joseviquezh/wardrobe:latest
+    image: ghcr.io/joseviquezh/wardrobe:sha-40e0fb5d8cad2fae4028fd71a594e3c33f18b6b8
     container_name: wardrobe
     restart: unless-stopped
     ports:

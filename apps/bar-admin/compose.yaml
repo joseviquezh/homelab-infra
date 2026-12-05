@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/joseviquezh/bar-admin:latest
+    image: ghcr.io/joseviquezh/bar-admin:sha-2edd2843594f572631a79d27e8c73acfa256dc46
     container_name: bar-admin
     restart: unless-stopped
     ports:

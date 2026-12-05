@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/joseviquezh/westmarch-chronicle:latest
+    image: ghcr.io/joseviquezh/westmarch-chronicle:sha-e24f57d3345211d870f82a2ff9fb7e6f29c5106b
     container_name: westmarch-chronicle
     restart: unless-stopped
     ports:
