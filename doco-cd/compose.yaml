@@ -1,3 +1,4 @@
+
 services:
   doco-cd:
     image: ghcr.io/kimdre/doco-cd:0.139.0@sha256:a897235a813f0d5cc9324d06724a1e2dea0bede9e3e149dac7702207449df7c4
@@ -16,6 +17,10 @@ services:
       - /var/run/docker.sock:/var/run/docker.sock
       - data:/data
 
+    networks:
+      - default
+      - palantir
+
     healthcheck:
       interval: 10s
       timeout: 5s
@@ -24,3 +29,8 @@ services:
 
 volumes:
   data:
+
+networks:
+  palantir:
+    external: true
+    name: palantir
