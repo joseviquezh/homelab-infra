@@ -3,11 +3,11 @@ services:
     image: ghcr.io/joseviquezh/bar-admin:sha-2edd2843594f572631a79d27e8c73acfa256dc46
     container_name: bar-admin
     restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
     ports:
       - "8083:80"
-  healthcheck:
-    test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/ || exit 1"]
-    interval: 30s
-    timeout: 5s
-    retries: 3
-    start_period: 10s
