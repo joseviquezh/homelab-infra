@@ -105,7 +105,7 @@ Moving tags such as `latest` are reserved for development and initial testing, n
 
 ## Bootstrap
 
-Doco-CD is installed on a host using the one-time bootstrap script:
+Doco-CD is installed on a host using a one-time bootstrap script:
 
 ```bash
 ./bootstrap.sh
