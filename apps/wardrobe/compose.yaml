@@ -1,0 +1,7 @@
+services:
+  app:
+    image: ghcr.io/joseviquezh/wardrobe:latest
+    container_name: wardrobe
+    restart: unless-stopped
+    ports:
+      - "8083:80"

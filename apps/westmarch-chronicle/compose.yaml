@@ -1,0 +1,7 @@
+services:
+  app:
+    image: ghcr.io/joseviquezh/westmarch-chronicle:latest
+    container_name: westmarch-chronicle
+    restart: unless-stopped
+    ports:
+      - "8081:80"

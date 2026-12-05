@@ -1,0 +1,8 @@
+name: westmarch-chronicle
+working_dir: apps/westmarch-chronicle
+---
+name: bar-admin
+working_dir: apps/bar-admin
+---
+name: wardrobe
+working_dir: apps/wardrobe
